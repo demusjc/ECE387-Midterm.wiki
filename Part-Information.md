@@ -2,7 +2,7 @@
 
 ## Background Information
 ### 16X2 LCD Display
-![](https://github.com/demusjc/EC387-Midterm/blob/master/MidtermDiagram1.png?raw=true)
+![](https://github.com/demusjc/EC387-Midterm/blob/master/LCD.PNG?raw=true)
 The LCD Display comes included with the standard Arduino Uno Starter Kit. This module is manipulated by manipulating data contained within its register. This module must be compatible with the Hitachi HD44780 Driver for the Arduino built-in libraries to interface with it.
 
 The contents of the register are manipulated using 4 data pins (11-14), an enable pin (6), and an RS pin (4). The remaining pins are responsible for powering the display backlight and the on screen character pixels or are not used this implementation.
