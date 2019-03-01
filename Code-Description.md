@@ -1,5 +1,8 @@
 # Supporting Code/References
 
+The Midterm.ino file represents code used by the Master Arduino
+The Midterm2.ino file represents code used by the Slave Arduino
+
 ## Included Modules
 Modules that were included with the Arduino starter kit are all supported by built in libraries and public domain examples online. Sample code from these resources were used to implement the use of the display, though modifications were obviously made to use information other than basic strings.
 
