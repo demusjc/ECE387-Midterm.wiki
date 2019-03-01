@@ -13,3 +13,8 @@ The IR flame detector does not require the use of any library functions to opera
 As mentioned in the Part Information page, the RadioHead.h library was used to interact with the device. This is an open source library often used in interfacing with cheap wireless communication devices.
 
 The basic examples that can be found online for each of these models was modified and combined to effectively implement a remote monitoring system for temperature and imminent flames.
+
+### Linked Libraries:
+* [RadioHead Library](http://www.airspayce.com/mikem/arduino/RadioHead/)
+* [433 MHz TX/RX Module](https://www.instructables.com/id/RF-315433-MHz-Transmitter-receiver-Module-and-Ardu/) - Does not reference the correct library (deprecated)
+* https://www.instructables.com/id/Arduino-Modules-Flame-Sensor/
