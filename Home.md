@@ -2,6 +2,10 @@
 
 ## Remote Fire/Temperature Sensor Project - By Justin Demus
 
+![](https://github.com/demusjc/ECE387-Midterm/blob/master/MidtermDiagram1.png?raw=true)
+
+![](https://github.com/demusjc/ECE387-Midterm/blob/master/MidtermDiagram2.png?raw=true)
+
 Utilizes IR Flame Sensor Module, Temperature Sensor, 16X2 LCD Display, 433 MHz TX/RX Modules, Piezo Speaker (Implemented using 2 Arduino Uno Microcontrollers)
 
 ### Overview
