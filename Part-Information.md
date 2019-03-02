@@ -13,6 +13,13 @@ As mentioned in the Overview, this display outputs either the temperature read b
 ### 433 MHz TX/RX Module
 ![](https://github.com/demusjc/EC387-Midterm/blob/master/TX_RX.jpg?raw=true)
 
+**Internal Circuitry**
+Receiver:
+![Receiver](https://github.com/demusjc/ECE387-Midterm/blob/master/RF-remote-receiver-circuit-diagram.png?raw=true)
+
+Transmitter:
+![Transmitter](https://github.com/demusjc/ECE387-Midterm/blob/master/RF-remote-transmitter-circuit-diagram.png?raw=true)
+
 The wireless TX/RX modules transmit information over the 433 MHz wireless band. The effectiveness of the range is not very consistent between each produced set of modules, with some users online reporting that effective transmission is lost after only 5ft with others attaining more success. Allegedly, some modules are capable of up to 90m of range, though this requires a very slow transmission rate to maintain a stable connection and is subject to environmental factors. Out of line of sight, transmission is poor if not negated entirely. Determining effective range is further complicated by the module's reliance on a wire to be used as an antennae. The use of a wire will, to a degree, improve performance.
 
 These modules transmit using the ASK protocol (Amplitude Shift Keying). This system transmits indiscriminately to all devices within range with no retransmit or acknowledgement of transmission, but uses 4-6 bit encoding as default. Each module has one dedicated 5V pin and one GND pin as well as one DATA pin (Diagrams may include additional pins in depiction of module).
