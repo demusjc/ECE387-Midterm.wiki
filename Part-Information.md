@@ -16,9 +16,11 @@ As mentioned in the Overview, this display outputs either the temperature read b
 **Internal Circuitry**
 
 Receiver:
+
 ![Receiver](https://github.com/demusjc/ECE387-Midterm/blob/master/RF-remote-receiver-circuit-diagram.png?raw=true)
 
 Transmitter:
+
 ![Transmitter](https://github.com/demusjc/ECE387-Midterm/blob/master/RF-remote-transmitter-circuit-diagram.png?raw=true)
 
 The wireless TX/RX modules transmit information over the 433 MHz wireless band. The effectiveness of the range is not very consistent between each produced set of modules, with some users online reporting that effective transmission is lost after only 5ft with others attaining more success. Allegedly, some modules are capable of up to 90m of range, though this requires a very slow transmission rate to maintain a stable connection and is subject to environmental factors. Out of line of sight, transmission is poor if not negated entirely. Determining effective range is further complicated by the module's reliance on a wire to be used as an antennae. The use of a wire will, to a degree, improve performance.
