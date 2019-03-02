@@ -14,6 +14,7 @@ As mentioned in the Overview, this display outputs either the temperature read b
 ![](https://github.com/demusjc/EC387-Midterm/blob/master/TX_RX.jpg?raw=true)
 
 **Internal Circuitry**
+
 Receiver:
 ![Receiver](https://github.com/demusjc/ECE387-Midterm/blob/master/RF-remote-receiver-circuit-diagram.png?raw=true)
 
