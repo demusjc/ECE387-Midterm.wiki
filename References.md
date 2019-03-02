@@ -18,3 +18,4 @@ The basic examples that can be found online for each of these models was modifie
 * [RadioHead Library](http://www.airspayce.com/mikem/arduino/RadioHead/)
 * [433 MHz TX/RX Module](https://www.instructables.com/id/RF-315433-MHz-Transmitter-receiver-Module-and-Ardu/) - Does not reference the correct library (deprecated)
 * https://www.instructables.com/id/Arduino-Modules-Flame-Sensor/
+* [433 MHz TX/RX Module Internal Circuitry](https://circuitdigest.com/electronic-circuits/rf-transmitter-and-receiver-circuit-diagram)
