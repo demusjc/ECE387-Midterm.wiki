@@ -32,9 +32,9 @@ The RadioHead open source library supports many inexpensive transmission devices
 ### IR Flame Detector
 ![](https://github.com/demusjc/EC387-Midterm/blob/master/IR.jpg?raw=true)
 
-The IR flame detector monitors the IR band (760nm ~ 1100nm) within a distance of approximately 3 feet for a flame source emitting heat in this spectrum. Within this distance it can detect the relative intensity of the flame to determine how close it is. In this implementation, the 3 foot distance is divided equally into a "Close" range of 0-1.5 ft and a "Distant" range of 1.5-3 ft.
+The IR flame detector monitors the IR band (760nm ~ 1100nm) within a distance of approximately 3 feet for a flame source emitting heat in this spectrum (assumes sensor is pointed directly in direction of flame). The original component allowed for analog output, allowing for a more accurate description of how close a flame is; however, this module proved to be dead on arrival. The replacement chip allows only digital output.
 
-The module has four pins: 5V, GND, and an Analog and Digital Output Pin. The presence of a flame can be communicated in either analog or digital readings (analog in this interpretation). An LED on the device indicates if it has determined a flame to exist or not. There is also a sensitivity adjustment setting on the device.
+The module has three pins: 5V, GND, and a Digital Output Pin. The presence of a flame is communicated via digital logic read from any digital pin. An LED on the device also indicates if it has detected a flame, mirroring the digital output. The original component was capable of outputing analog values to designate in what approximate range a fire was detected (eg. a fire is detected with 1.5 ft vs within 3 ft). Code interpreting an analog readout was commented when implementing the replacement chip. There is also a sensitivity adjustment setting on the device that allows for an accurate reading up to three ft. Further increasing the sensitivity past this point makes the module liable for sensing ambient heat and may output digital HIGH constantly.
 
 ### Piezo Buzzer
 ![](https://github.com/demusjc/EC387-Midterm/blob/master/Piezo.PNG?raw=true)
